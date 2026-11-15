@@ -19,6 +19,11 @@ window.AITEL = window.AITEL || {};
 window.AITEL.publications = {
   international: [
     {
+      authors: "S. Lee†, N. Kang, G. Geum, C. Han, D. Shin, __H. Lee*__, J. Choe, H. Lee*",
+      title: "Directional Pin-Fin Arrays for Multi-Nozzle Jet Impingement Cooling of High-Heat-Flux SiC Power Modules",
+      status: "under review"
+    },
+    {
       authors: "J. Lee†, **J. Park†**, J. Park, K. Kim, K. Yu, H.-J. Pyo, __H. Lee*__, H. Lee*",
       title: "Coupled Thermal-Electromagnetic Performance of Slot-Integrated Vapor Chambers in High-Speed Hairpin Motors",
       status: "in revision"
@@ -91,6 +96,12 @@ window.AITEL.publications = {
   ],
 
   domestic: [
+    {
+      authors: "**J. Park†**, Y. Kim, __H. Lee__, H. Lee*",
+      title: "Two-way Thermal Co-Simulation and PINN Framework for Electric motors",
+      venue: "ASME International Technical Conference and Exhibition on Packaging and Integration of Electronic and Photonic Microsystems",
+      detail: "San Diego, CA, Oct 26 – Oct 29, 2026.", year: 2026
+    },
     {
       authors: "**J. Park†**, J. Lee, Y. Kim, __H. Lee*__, and H. Lee*",
       title: "Two-Way Electromagnetic–Thermal Coupled Analysis Framework for Electric Motor Thermal Management",
