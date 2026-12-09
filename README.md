@@ -56,7 +56,6 @@ assets/img/             사진·로고
 - **연구 분야 카드(01–03)** 사진: `assets/img/areas/`
   - 카드 02의 구동모터 사진은 Bosch Media Service 보도자료 사진("Picture: Bosch" 표기 조건으로 무료 게재)입니다.
     기업과 공동연구 중인 제품의 상세 구조는 싣지 않고, 이미 공개된 일반 구조 사진에 출처를 표기합니다.
-- 카드 아래 한 줄 연구 흐름(Applications → … → Optimized thermal solutions)은 `index.html` 의 `flow-mini` 목록입니다. 필요 없으면 그 `<ol>` 을 지우면 됩니다.
 - 다른 연구자의 논문 그림이나 진행 중인 연구의 세부 그림은 싣지 않고, 연구실 그림이나 기업이 공개한 자료를 출처와 함께 쓰는 것을 원칙으로 합니다.
 
 ### 소식 사진

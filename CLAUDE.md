@@ -16,7 +16,7 @@
 - `.nojekyll` 이 있어 저장소 파일이 그대로 공개된다 (이 파일 포함). **공개되면 안 되는 내용은 저장소에 쓰지 않는다.**
 
 ## 교수님이 정한 원칙 (계속 지킬 것)
-- Home은 단순하게. 화려한 섹션을 늘리지 않는다.
+- Home은 단순하게. 화려한 섹션을 늘리지 않는다. "Applications → … → Optimized thermal solutions" 같은 단계 흐름도처럼 AI가 만든 듯한 요소는 넣지 않는다 (2026.12 교수님 요청으로 삭제).
 - 메인 문구: `Physics-informed AI<br>for thermal &amp; energy&nbsp;systems.` — "energy systems" 가 줄바꿈되지 않게 `&nbsp;` 유지.
 - 연구실 로고 = 그라데이션 글자 "AITEL" (`<span class="wordmark">AITEL</span>`). 이미지 로고(`logo.png`)는 쓰지 않음. 파비콘은 그라데이션 "A".
 - 그림·사진
