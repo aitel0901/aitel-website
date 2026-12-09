@@ -102,6 +102,36 @@ window.AITEL.publications = {
 
   domestic: [
     {
+      authors: "**M. Jung†**, **J. Park**, __H. Lee*__",
+      title: "Parametric POD-Based Surrogate Modeling of Three-Dimensional Thermal Stress Fields in Radiant Tubes",
+      venue: "2026 Winter Conference of the Korean Society for Fluid Machinery",
+      detail: "Jeju, Republic of Korea, December 1–5, 2026.", year: 2026
+    },
+    {
+      authors: "**G. Kim†**, __H. Lee*__",
+      title: "POD-Informed Symbolic Regression for Predicting Heat Transfer and Pressure Drop across Diverse Pin-Fin Geometries",
+      venue: "2026 Winter Conference of the Korean Society for Fluid Machinery",
+      detail: "Jeju, Republic of Korea, December 1–5, 2026.", year: 2026
+    },
+    {
+      authors: "**J. Kwon†**, Y. Kim, H. Park, S. Kwon, N. Kang, H. Lee, __H. Lee*__",
+      title: "2.5D Topology Optimization of Multichannel Heat Sinks for Power Module Cooling",
+      venue: "2026 Winter Conference of the Korean Society for Fluid Machinery",
+      detail: "Jeju, Republic of Korea, December 1–5, 2026.", year: 2026
+    },
+    {
+      authors: "**S. Kim†**, **G. Kim**, __H. Lee*__",
+      title: "Multi-Objective Optimization of a Fluid-Jet Nozzle Using Multiple Surrogate Models",
+      venue: "2026 Winter Conference of the Korean Society for Fluid Machinery",
+      detail: "Jeju, Republic of Korea, December 1–5, 2026.", year: 2026
+    },
+    {
+      authors: "**J. Park†**, J. Hwang, H. Park, S. Kwon, N. Kang, H. Lee*, __H. Lee*__",
+      title: "Optimization of Multichannel Heat Sinks for Double-Sided Cooling of Power Modules Using a Physics-Informed Surrogate Model",
+      venue: "2026 Winter Conference of the Korean Society for Fluid Machinery",
+      detail: "Jeju, Republic of Korea, December 1–5, 2026.", year: 2026
+    },
+    {
       authors: "**J. Park†**, Y. Kim, __H. Lee__, H. Lee*",
       title: "Two-way Thermal Co-Simulation and PINN Framework for Electric motors",
       venue: "ASME International Technical Conference and Exhibition on Packaging and Integration of Electronic and Photonic Microsystems",
