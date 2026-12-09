@@ -21,6 +21,23 @@
 window.AITEL = window.AITEL || {};
 window.AITEL.news = [
   {
+    id: "2026-ksfm-winter",
+    tag: "Conference",
+    title: "Presentations at 2026 KSFM Winter Conference",
+    who: "박진현 · 김서연 · 권지훈 · 김기광 · 정민영 학생",
+    date: "2026.12.01–05",
+    body: ["창립 30주년 기념 한국유체기계학회 2026년도 동계학술대회(쉐라톤 제주)에 참석하여 박진현 학생이 구두 발표를, 김서연 · 권지훈 · 김기광 · 정민영 학생이 포스터 발표를 진행하였습니다."],
+    images: [
+      "assets/img/news/2026-ksfm-winter-1.jpg",
+      "assets/img/news/2026-ksfm-winter-2.jpg",
+      "assets/img/news/2026-ksfm-winter-3.jpg",
+      "assets/img/news/2026-ksfm-winter-4.jpg",
+      "assets/img/news/2026-ksfm-winter-5.jpg",
+      "assets/img/news/2026-ksfm-winter-6.jpg"
+    ],
+    focus: "50% 15%"
+  },
+  {
     id: "2026-asme-interpack",
     tag: "Conference",
     title: "Presentations at ASME InterPACK 2026",
