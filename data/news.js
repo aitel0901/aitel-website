@@ -41,7 +41,7 @@ window.AITEL.news = [
     id: "2026-asme-interpack",
     tag: "Conference",
     title: "Presentations at ASME InterPACK 2026",
-    who: "박진현 학생, 이하은 교수",
+    who: "박진현 학생",
     date: "2026.10.26–29",
     body: ["ASME InterPACK 2026(미국 샌디에이고)에 참석하여 박진현 학생과 이하은 교수가 연구 발표를 진행하였습니다."],
     images: ["assets/img/news/2026-interpack-1.jpg", "assets/img/news/2026-interpack-2.jpg"],
@@ -53,7 +53,7 @@ window.AITEL.news = [
     id: "2026-electronics-cooling-workshop",
     tag: "Conference",
     title: "Presentations at the 4th Electronics Cooling & Thermal Management Workshop",
-    who: "정민영 · 박진현 학생, 이하은 교수",
+    who: "정민영 · 박진현 학생",
     date: "2026.10.23",
     body: [
       "제4회 전자장비냉각 및 열관리 통합 Workshop(더그랜드롯데 서울)에 정민영·박진현 학생과 이하은 교수가 참석하여 연구 발표를 진행하였습니다.",
