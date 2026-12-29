@@ -29,7 +29,7 @@ window.AITEL.publications = {
       status: "submitted"
     },
     {
-      authors: "S. Lee†, N. Kang, G. Geum, C. Han, D. Shin, __H. Lee*__, J. Choe, H. Lee*",
+      authors: "S. Lee†, N. Kang, G. Geum, C. Han, D. Shin, __H. Lee*__, J. Cho, H. Lee*",
       title: "Directional Pin-Fin Arrays for Multi-Nozzle Jet Impingement Cooling of High-Heat-Flux SiC Power Modules",
       venue: "Applied Thermal Engineering",
       detail: "315 (2027) 134481", year: 2027, metric: "IF 6.1, JCR top 5.2%"
