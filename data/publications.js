@@ -19,6 +19,11 @@ window.AITEL = window.AITEL || {};
 window.AITEL.publications = {
   international: [
     {
+      authors: "**M. Jung†**, **J. Park**, __H. Lee*__",
+      title: "Parametric POD-Based Surrogate Modeling of Three-Dimensional Thermal Stress Fields in Radiant Tubes",
+      status: "submitted"
+    },
+    {
       authors: "Y. Kim†, J. Nam, S. Lee, __H. Lee__, H. Lee*",
       title: "Spatially Selective Thermal Coupling for Crosstalk Mitigation in AI Accelerators",
       status: "submitted"
@@ -26,7 +31,8 @@ window.AITEL.publications = {
     {
       authors: "S. Lee†, N. Kang, G. Geum, C. Han, D. Shin, __H. Lee*__, J. Choe, H. Lee*",
       title: "Directional Pin-Fin Arrays for Multi-Nozzle Jet Impingement Cooling of High-Heat-Flux SiC Power Modules",
-      status: "under review"
+      venue: "Applied Thermal Engineering",
+      detail: "315 (2027) 134481", year: 2027, metric: "IF 6.1, JCR top 5.2%"
     },
     {
       authors: "J. Lee†, **J. Park†**, J. Park, K. Kim, K. Yu, H.-J. Pyo, __H. Lee*__, H. Lee*",
